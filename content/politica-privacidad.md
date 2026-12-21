@@ -73,7 +73,7 @@ Correo: [mimusestilistas@gmail.com](mailto:mimusestilistas@gmail.com)
 
 A8 C/ Ezcurdia 194 2ºA 33203 Gijón
 info@coberlegal.es
-984 491 470
+604 81 26 95
 www.coberlegal.es
 
 ---
