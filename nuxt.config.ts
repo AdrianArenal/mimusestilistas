@@ -61,6 +61,10 @@ export default defineNuxtConfig({
 
   compatibilityDate: '2024-11-01',
 
+  routeRules: {
+    '/unas-pola-de-siero': { redirect: { to: '/servicios', statusCode: 301 } }
+  },
+
   nitro: {
     prerender: {
       routes: [
